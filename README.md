@@ -15,7 +15,9 @@ I build web and mobile apps, the backends behind them, and the pipelines and inf
 - Sole developer of [Salamkids](https://salamkids.tv), grown from zero to 52K+ users
 - Led the rebuild of [Buzbee](https://buzbeeapps.com) from React Native to Flutter in under three months
 
-### Demos you can open
+### Projects you can open
+
+My own work, not client projects. The code is all there.
 
 <p>
   <a href="https://github.com/AbdulWahabTanveer/eks-gitops-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-eks-dark.svg"><img src="assets/demo-eks-light.svg" width="410" alt="eks-gitops-platform: A Kubernetes platform on EKS with Helm, Argo CD, AWS CDK and Terraform"></picture></a>
