@@ -18,30 +18,22 @@ I build web and mobile apps, the backends behind them, and the pipelines and inf
 ### Demos you can open
 
 <p>
-  <a href="https://github.com/AbdulWahabTanveer/eks-gitops-platform">
-    <picture>
+  <a href="https://github.com/AbdulWahabTanveer/eks-gitops-platform"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/demo-eks-dark.svg">
       <img src="assets/demo-eks-light.svg" width="410" alt="eks-gitops-platform: A Kubernetes platform on EKS with Helm, Argo CD, AWS CDK and Terraform">
-    </picture>
-  </a>
-  <a href="https://github.com/AbdulWahabTanveer/zero-downtime-releases">
-    <picture>
+    </picture></a>
+  <a href="https://github.com/AbdulWahabTanveer/zero-downtime-releases"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/demo-releases-dark.svg">
       <img src="assets/demo-releases-light.svg" width="410" alt="zero-downtime-releases: Canary and blue-green releases that roll back on their own when the metrics go bad">
-    </picture>
-  </a>
-  <a href="https://github.com/AbdulWahabTanveer/slo-observability">
-    <picture>
+    </picture></a>
+  <a href="https://github.com/AbdulWahabTanveer/slo-observability"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/demo-slo-dark.svg">
       <img src="assets/demo-slo-light.svg" width="410" alt="slo-observability: SLOs, burn-rate alerts and Grafana dashboards, all kept and tested as code">
-    </picture>
-  </a>
-  <a href="https://github.com/AbdulWahabTanveer/cdk-serverless-ecs">
-    <picture>
+    </picture></a>
+  <a href="https://github.com/AbdulWahabTanveer/cdk-serverless-ecs"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/demo-serverless-dark.svg">
       <img src="assets/demo-serverless-light.svg" width="410" alt="cdk-serverless-ecs: One service on Lambda and on ECS Fargate, deployed from a single AWS CDK app">
-    </picture>
-  </a>
+    </picture></a>
 </p>
 
 Running now: [course platform](https://course.demos.bitsaway.com) · [release dashboard](https://releases.demos.bitsaway.com) · [SLO dashboard](https://grafana.demos.bitsaway.com/d/slo-overview)
