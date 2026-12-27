@@ -18,22 +18,10 @@ I build web and mobile apps, the backends behind them, and the pipelines and inf
 ### Demos you can open
 
 <p>
-  <a href="https://github.com/AbdulWahabTanveer/eks-gitops-platform"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/demo-eks-dark.svg">
-      <img src="assets/demo-eks-light.svg" width="410" alt="eks-gitops-platform: A Kubernetes platform on EKS with Helm, Argo CD, AWS CDK and Terraform">
-    </picture></a>
-  <a href="https://github.com/AbdulWahabTanveer/zero-downtime-releases"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/demo-releases-dark.svg">
-      <img src="assets/demo-releases-light.svg" width="410" alt="zero-downtime-releases: Canary and blue-green releases that roll back on their own when the metrics go bad">
-    </picture></a>
-  <a href="https://github.com/AbdulWahabTanveer/slo-observability"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/demo-slo-dark.svg">
-      <img src="assets/demo-slo-light.svg" width="410" alt="slo-observability: SLOs, burn-rate alerts and Grafana dashboards, all kept and tested as code">
-    </picture></a>
-  <a href="https://github.com/AbdulWahabTanveer/cdk-serverless-ecs"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/demo-serverless-dark.svg">
-      <img src="assets/demo-serverless-light.svg" width="410" alt="cdk-serverless-ecs: One service on Lambda and on ECS Fargate, deployed from a single AWS CDK app">
-    </picture></a>
+  <a href="https://github.com/AbdulWahabTanveer/eks-gitops-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-eks-dark.svg"><img src="assets/demo-eks-light.svg" width="410" alt="eks-gitops-platform: A Kubernetes platform on EKS with Helm, Argo CD, AWS CDK and Terraform"></picture></a>
+  <a href="https://github.com/AbdulWahabTanveer/zero-downtime-releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-releases-dark.svg"><img src="assets/demo-releases-light.svg" width="410" alt="zero-downtime-releases: Canary and blue-green releases that roll back on their own when the metrics go bad"></picture></a>
+  <a href="https://github.com/AbdulWahabTanveer/slo-observability"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-slo-dark.svg"><img src="assets/demo-slo-light.svg" width="410" alt="slo-observability: SLOs, burn-rate alerts and Grafana dashboards, all kept and tested as code"></picture></a>
+  <a href="https://github.com/AbdulWahabTanveer/cdk-serverless-ecs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-serverless-dark.svg"><img src="assets/demo-serverless-light.svg" width="410" alt="cdk-serverless-ecs: One service on Lambda and on ECS Fargate, deployed from a single AWS CDK app"></picture></a>
 </p>
 
 Running now: [course platform](https://course.demos.bitsaway.com) · [release dashboard](https://releases.demos.bitsaway.com) · [SLO dashboard](https://grafana.demos.bitsaway.com/d/slo-overview)
@@ -41,20 +29,8 @@ Running now: [course platform](https://course.demos.bitsaway.com) · [release da
 ### What I work with
 
 <p>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/stack-full-stack-dark.svg">
-      <img src="assets/stack-full-stack-light.svg" width="410" alt="Full-stack: TypeScript, Node.js, .NET, Django, React, Angular, Next.js, Go">
-    </picture>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/stack-devops-dark.svg">
-      <img src="assets/stack-devops-light.svg" width="410" alt="DevOps and cloud: AWS, GCP, Kubernetes, Docker, Terraform, Actions, Azure, Jenkins">
-    </picture>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
-      <img src="assets/stack-mobile-light.svg" width="410" alt="Mobile: Flutter, Android, iOS, Firebase">
-    </picture>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg">
-      <img src="assets/stack-data-light.svg" width="410" alt="Data: PostgreSQL, MongoDB, SQL Server, Firestore">
-    </picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-full-stack-dark.svg"><img src="assets/stack-full-stack-light.svg" width="410" alt="Full-stack: TypeScript, Node.js, .NET, Django, React, Angular, Next.js, Go"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-devops-dark.svg"><img src="assets/stack-devops-light.svg" width="410" alt="DevOps and cloud: AWS, GCP, Kubernetes, Docker, Terraform, Actions, Azure, Jenkins"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><img src="assets/stack-mobile-light.svg" width="410" alt="Mobile: Flutter, Android, iOS, Firebase"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img src="assets/stack-data-light.svg" width="410" alt="Data: PostgreSQL, MongoDB, SQL Server, Firestore"></picture>
 </p>
